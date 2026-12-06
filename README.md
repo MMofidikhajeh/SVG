@@ -60,10 +60,15 @@ SVG matches the parameter footprint of strong baselines while significantly outp
 
 **Oxford Pets** (Image Size: 224x224)
 
-| Method | Accuracy (%) | Trainable Parameters |
-| :--- | :---: | :---: |
-| Frozen ViT + **SVG Biases** (Ours) | **81.36** | 7,184 (Head + SVG) |
-| Frozen ViT (Linear Probing) | 78.20 | 7,141 (Head only) |
+| Method          | Oxford-Pets | Flowers-102 | Food-101 | CUB-200 | Adapter #Params |
+| :-------------- | :---------: | :---------: | :------: | :-----: | :-------------: |
+| ViT-Tiny        |   76.56%    |   75.95%    |  53.22%  |  61.98%  |        0        |
+| ViT-Tiny + SVG  |   79.78%    |   77.33%    |  65.59%  |  65.71%  |       91        |
+| VPT             |   86.97%    |   80.61%    |  79.52%  |  71.75%  |    23,040       |
+| VPT-shallow     |   84.38%    |   78.03%    |  73.35%  |  68.00%  |     1,920       |
+| Bitfit          |   88.23%    |   86.96%    |**81.14%**|  76.67%  |    25,728       |
+| LoRA            |   87.76%    |   90.49%    |  80.49%  |**77.99%**|   110,592       |
+| **LoRA + SVG**  | **88.25%**  | **90.57%**  |  80.93%  |  77.98%  |   110,683       |
 
 ## 🛠️ Training Setup & Hyperparameters
 The model was trained using the following configuration to ensure fair comparison and optimal convergence:
