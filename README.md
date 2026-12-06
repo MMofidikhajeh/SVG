@@ -58,7 +58,7 @@ SVG matches the parameter footprint of strong baselines while significantly outp
 
 ### Experiment 2: Fine-tuning pre-trained ViT on fine-grained datasets.
 
-**Oxford Pets** (Image Size: 224x224)
+**All Fine-Grained Dataset** (Image Size: 224x224)
 
 | Method          | Oxford-Pets | Flowers-102 | Food-101 | CUB-200 | Adapter #Params |
 | :-------------- | :---------: | :---------: | :------: | :-----: | :-------------: |
